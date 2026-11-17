@@ -55,6 +55,6 @@ e não esquecer de narrar a historia dos 100 peregrinos velhos e jovens  com cav
 
 ↪ [Etappe-09_Grijo_Branca-Alb-a-Velha](Etappe-09_Grijo_Branca-Alb-a-Velha.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

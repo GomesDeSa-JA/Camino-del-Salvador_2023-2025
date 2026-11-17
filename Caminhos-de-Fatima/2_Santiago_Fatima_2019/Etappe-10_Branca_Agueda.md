@@ -65,6 +65,6 @@ Calçou as botas de montanha, preparou a mochila e disse à família: «Vou-me e
 
 ↪ [Etappe-11_Agueda_Sernadelo](Etappe-11_Agueda_Sernadelo.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

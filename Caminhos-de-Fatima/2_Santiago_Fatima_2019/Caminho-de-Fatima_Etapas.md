@@ -91,7 +91,11 @@
 
 ---
 
+🔁 [Credencial del Peregrino – Camino Levante  →  Fátima – ](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/03_Camino-Levante_2015_2019/Camino-de-Levante_Credencial-del-Peregrino.md)
+
 🔁 [ Os Caminhos](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Os_Caminhos.md)
+
+🔁 [Index](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Index.md)
 
 ---
 #### Obsidian-Link

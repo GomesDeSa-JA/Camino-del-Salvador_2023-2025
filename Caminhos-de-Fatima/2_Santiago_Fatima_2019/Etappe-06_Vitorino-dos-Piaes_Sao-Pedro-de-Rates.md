@@ -52,6 +52,6 @@
 
 ↪ [Etappe-07_Sao-Pedro-de-Rates_Porto](Etappe-07_Sao-Pedro-de-Rates_Porto.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

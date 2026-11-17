@@ -67,8 +67,6 @@
 
 ![](media3/20190625-122625.webp)
 
-![](media3/20190625-122633.webp)
-
 ![](media3/20190625-122908.webp)
 
 ![](media3/20190625-123354.webp)
@@ -103,6 +101,6 @@
 
 ↪ [Etappe-14_Rabaçal_Ansiao](Etappe-14_Rabaçal_Ansiao.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

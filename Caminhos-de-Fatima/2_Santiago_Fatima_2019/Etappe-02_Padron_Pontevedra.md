@@ -82,6 +82,6 @@
 
 ↪ [Etappe-03_Pontevedra_O-Porrino](Etappe-03_Pontevedra_O-Porrino.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

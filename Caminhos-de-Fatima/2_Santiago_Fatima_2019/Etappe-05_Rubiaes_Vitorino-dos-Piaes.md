@@ -120,6 +120,6 @@ Albergue de Peregrinos de S. Pedro de Rubiães
 
 ↪ [Etappe-06_Vitorino-dos-Piaes_Sao-Pedro-de-Rates](Etappe-06_Vitorino-dos-Piaes_Sao-Pedro-de-Rates.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

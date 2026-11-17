@@ -29,6 +29,6 @@ Uma cerveja artesanal "tinha um gosto especial" já fora da data.
 
 ↪ [Etappe-12_Sernadelo_Coimbra](Etappe-12_Sernadelo_Coimbra.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→

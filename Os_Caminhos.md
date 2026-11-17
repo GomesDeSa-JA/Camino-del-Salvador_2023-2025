@@ -14,7 +14,7 @@ Date: 2026-11-07
 
 🔁 [Camino de Levante](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/03_Camino-Levante_2015_2019/Camino-de-Levante_Etapas.md)
 
-![](Rota-Carmelita6.png)  [Santiago de Compostela→Fátima]( https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+![](Rota-Carmelita6.png)  [Santiago de Compostela → Fátima]( https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
 
 🔁 [Camino del Norte –Readme– ](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Readme.md)
 

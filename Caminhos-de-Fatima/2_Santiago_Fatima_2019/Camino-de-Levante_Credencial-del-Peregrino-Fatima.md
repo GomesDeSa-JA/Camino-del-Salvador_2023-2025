@@ -1,6 +1,6 @@
 ## Camino de Levante 2015  **∵**  2019  
 
-### Credencial del Peregrino, de  mis Caminos
+### Credencial del Peregrino 
 
  ![](media01/PilgerstabmitMuchel2.png) 
 
@@ -93,8 +93,8 @@ Suponho que, nesse dia, se tivessem reunido mais peregrinos neste local do que o
  
 ↪ [Etappe-01_Valencia_Silla](Etappe-01_Valencia_Silla.md)
 
- 🔁  [Camino-de-Levante_Etapas](Camino-de-Levante_Etapas.md)
+↪ [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
 
- 
+
  ...→

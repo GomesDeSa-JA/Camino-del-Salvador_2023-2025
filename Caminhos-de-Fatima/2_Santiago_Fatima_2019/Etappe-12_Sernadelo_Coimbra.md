@@ -55,6 +55,6 @@ Aqui neste restaurante, tambem se não estragava nada, porque tudo era aproveita
 
 ↪ [Etappe-13_Coimbra_Rabaçal](Etappe-13_Coimbra_Rabaçal.md)
 
-🔁  [Caminho-de-Fatima_Etapas](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
+🔁  [Caminho-de-Fatima_Etapas](Caminho-de-Fatima_Etapas.md)
 
  ...→
