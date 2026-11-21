@@ -179,6 +179,14 @@ I did not disagree with her because the Camino Primitivo is undoubtedly exactly 
 ![](media/2023_Etappe-07/2023-04-26_2023-05-03_Credencial-del-Peregrino_Camino-de-San-Salvador4.jpeg)
 ![](media/2023_Etappe-07/2023-04-26_2023-05-03_Credencial-del-Peregrino_Camino-de-San-Salvador5.jpeg)
 
+<details>
+<summary></summary>
+
+![](media/2023_Etappe-07/20230503_081300_Mieres.webp)
+
+![](media/2023_Etappe-07/20230503_181900_Oviedo.webp)
+
+</details>
 </details>
 
 ---

@@ -5,6 +5,16 @@
 26 April 2023
 
 Ankunft  ⁘  Chegada  ⁘  Llegada  ⁘  Arrival
+
+<details>
+<summary></summary>
+
+![](20230425-051500-Flixbus-gebucht.webp)
+
+![](20230426_102436.jpg)
+
+</details>
+
 #### Convento de San Marcos ⁘ Plaza de San Marcos
 
 ![](media/2023_Etappe-00/20230426_142607c.jpg)

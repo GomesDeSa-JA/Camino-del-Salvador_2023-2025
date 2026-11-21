@@ -49,6 +49,15 @@ En el año 2025 se me pasó por alto; el poncho ya limita la visión.
 
 ---
 
+<details>
+<summary></summary>
+
+![](media/2023_Etappe-02/20230428-1653-La-Robla.webp)
+
+</details>
+
+---
+
 🔁 [Camino-del-Salvador_Etappen](Camino-del-Salvador_Etappen.md)
 
 ↪ [La-Robla_Poladura-de-la-Tercia](Etapa-03_La-Robla_Poladura-de-la-Tercia.md)

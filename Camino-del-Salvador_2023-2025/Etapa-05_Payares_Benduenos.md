@@ -132,6 +132,15 @@ Si la iglesia está cerrada, pregúntale a Sandra; ella tiene la llave.
 
 ---
 
+<details>
+<summary></summary>
+
+![](20230502_173900-Mieres.webp)
+
+</details>
+
+---
+
 🔁 [Camino-del-Salvador_Etappen](Camino-del-Salvador_Etappen.md)
 
 ↪ [Etapa-06_Benduenos_Mieres](Etapa-06_Benduenos_Mieres.md)
@@ -140,7 +149,7 @@ Si la iglesia está cerrada, pregúntale a Sandra; ella tiene la llave.
 
 _좋은 길 되세요_ (jo-eun gil doeseyo) 
 
-...→
+**...→**
 
 
 
