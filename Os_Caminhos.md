@@ -81,13 +81,13 @@ Los compañeros de viaje 👍 vuelven a reunirse más tarde.
 
 **Updated:** 2026-11-07 20:40
 
-</details>
-
 **Obsidian Links**
  >*Internal links that don't work on GitHub*
  
  ↪  [Index](Index.md)
  
  ↪ [Readme](Jakobswege/07_Camino-del-Norte_2024/Readme.md)
+
+</details>
 
  ...→

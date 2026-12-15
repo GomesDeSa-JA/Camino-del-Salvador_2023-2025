@@ -10,7 +10,8 @@ O certo é que, por volta de 1976, debilitada pela idade e por graves problemas 
 #### Meu Tio-avô
 
 >Quem conheceu o meu tio-avô sabia que ele era uma pessoa pacífica e, no seu comportamento, eram visíveis indícios desses acontecimentos, de tal forma que todos sabiam de algo, mas ninguém questionava, muito menos falava abertamente sobre o que tinha acontecido. Em vez disso, fizeram votos à Nossa Senhora de Fátima para superar esses momentos de angústia e incerteza. 
-..., ... .
+
+[Tio Armando](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Before_1950/1930-1975_O-tio-Armando.md)
 ..., ... . 
 ..., ... .
 
@@ -33,6 +34,9 @@ Zu diesem Zeitpunkt wurde Tante Elena bereits im Krankenhaus in Viseu versorgt. 
 ---
 #### Mein Großonkel
 >Wer meinen Großonkel kannte, wusste, dass er ein friedlicher Mensch war, und in seinem Verhalten waren Anzeichen dieser Ereignisse so deutlich zu erkennen, dass zwar jeder etwas ahnte, aber niemand Fragen stellte, geschweige denn offen darüber sprach, was geschehen war. Stattdessen legten sie Nossa Senhora de Fátima ein Gelübde ab, um diese Momente der Sorge und Ungewissheit zu überwinden.
+
+[Tio Armando](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Before_1950/1930-1975_O-tio-Armando.md)
+
 </details>
 
 ---
@@ -74,6 +78,11 @@ Als sie mir einen Screenshot schickte, war ich nicht überrascht, dass das Foto 
 
 🔁 [As Promessas](https://medium.com/@gomoariussaense/as-promessas-2727c31cbcda)
 
+---
+
+<details>
+<summary></summary>
+
 #### Obsidian-Link
 >*Internal links that don't work on GitHub*
 
@@ -82,5 +91,7 @@ Als sie mir einen Screenshot schickte, war ich nicht überrascht, dass das Foto 
 ↪ [Os Caminhos](Os_Caminhos.md)
 
 ↪ [Index](Index.md)
+
+</details>
 
  ...→
