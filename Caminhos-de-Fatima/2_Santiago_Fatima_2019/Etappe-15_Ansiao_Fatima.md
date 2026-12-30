@@ -79,8 +79,6 @@ Rua do Casal
 
 ---
 
-
-
 #### 🇵🇹 **O plano para as últimas etapas era o seguinte:**
 
 **Ansião – Caxarias** e a última etapa **Caxarias – Fátima**. No entanto, quando cheguei a Caxarias, almocei o «prato do dia». Ainda era muito cedo, sentia-me relativamente bem e, por isso, achei que seria melhor continuar a caminhada até Fátima e ficar lá duas noites, em vez de perder tempo aqui à procura de alojamento. Assim, reservei duas noites na Residencial Pereira e prossegui o meu caminho até Fátima.

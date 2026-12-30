@@ -52,7 +52,8 @@ This route takes us there too
 
 Este caminho também nos leva até lá
 
-![](media/Brienzwiler-Brünigpass.jpg)
+![](media/Brienzwiler-Brünigpass.webp)
+
 
 Auch dieser Weg führt uns dorthin
 
@@ -130,20 +131,22 @@ The lady who attended to me saw me with my small rucksack; I wasn’t tired, I l
 
 </details>
 
-[![Vila-do-Conde – Brienzwiler](media/Stempel-Brienzwiler.png)](media/PT-Vila-do-Conde_CH-Brienzwiler.pdf)
+[![Vila-do-Conde – Brienzwiler](media/Stempel-Brienzwiler.webp)](media/PT-Vila-do-Conde_CH-Brienzwiler.pdf)
 
 ---
 
 Começar o caminho aqui seria o meu sonho.
-
 Hier den Weg zu beginnen, wäre mein Traum.
 
-![](media/Interlaken-Brienzwiler.jpg)
+![](media/Interlaken-Brienzwiler.Webp)
 
 Mi sueño sería empezar el camino aquí
-
 It would be my dream to start the way here
 
+---
+
 🔁 [Camino-del-Salvador_Etappen](Camino-del-Salvador_Etappen.md)
+
+🔁 [Montreux](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Before_2024/Montreux-DE.md)
 
  ...→
