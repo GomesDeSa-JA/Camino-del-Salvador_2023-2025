@@ -1,8 +1,10 @@
+[↪ Montreux](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Before_2024/Montreux-DE.md)
 
-# O Meu Caminho
+---
+### O Meu Caminho
 ***Memórias, Credenciais e Horizontes por descobrir***
 
-## 📜 A História da Minha Credencial 
+#### 📜 A História da Minha Credencial 
 
 <details>
 <summary>🇵🇹 O início de tudo</summary>
@@ -22,10 +24,10 @@ Agora, não sei qual será o Caminho que vai narrar, com passos documentados nes
 </details>
 
 ---
-# Mein Weg
+### Mein Weg
 ***Erinnerungen, Pilgerausweise und zu entdeckende Horizonte***
 
-## 📜 Die Geschichte meines Pilgerausweises
+#### 📜 Die Geschichte meines Pilgerausweises
 
 <details>
 <summary>🇩🇪 Wie alles begann </summary>
@@ -60,10 +62,10 @@ Auch dieser Weg führt uns dorthin
 Este camino también nos lleva hasta allá.
 
 ---
-# Mi camino
+### Mi camino
 ***Recuerdos, Credenciales de Peregrino y Horizontes por descubrir***
 
-## 📜 La Historia de mi Credencial de Peregrino
+#### 📜 La Historia de mi Credencial de Peregrino
 
 <details>
 <summary>🇪🇸 Cómo empezó todo</summary>
@@ -84,10 +86,10 @@ Ahora no sé cuál será el Camino que narrará, con pasos documentados en estos
 </details>
 
 ---
-# My journey 
+### My journey 
 ***Memories, Pilgrim’s Credentials and Horizons yet to be discovered***
 
-## 📜 The story of my pilgrim’s credential
+#### 📜 The story of my pilgrim’s credential
 
 <details>
 <summary>🇬🇧 How it all began </summary>
@@ -108,7 +110,7 @@ The lady who attended to me saw me with my small rucksack; I wasn’t tired, I l
 
 ---
 
-## A minha Credencial com Horizontes por descobrir
+#### A minha Credencial com Horizontes por descobrir
 
 - Significado de la inscripción
 - Significado da inscrição
